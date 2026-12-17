@@ -6,4 +6,4 @@ These icons are pulled from Applications, Applications > Utilities, and System >
 
 If you would like to extract icons from mac apps yourself, right-click an app, click "show package contents", and go to Contents > Resources and find the .icns file of the app. If there are lots of files or you can't find the icon, search for "icns" in the folder and you should be able to find it.
 # How do I download these?
-(im putting the files in. why are you here? this just got created!)
+Go to the releases page and download the .zip file :D
